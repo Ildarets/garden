@@ -1,0 +1,29 @@
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+build/
+coverage/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Платформенные и локальные настройки Firebase
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+firebase-debug.log
+.firebaserc
+
+# Cloud Functions
+functions/lib/
+functions/node_modules/
+functions/coverage/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
